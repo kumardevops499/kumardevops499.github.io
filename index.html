@@ -1,0 +1,257 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Carter | Software Developer Portfolio</title>
+  <meta name="description" content="Portfolio website of Alex Carter, a software developer building scalable web applications, APIs, and user-focused digital products." />
+
+  <meta property="og:title" content="Alex Carter | Software Developer Portfolio" />
+  <meta property="og:description" content="Explore projects, skills, services, and contact details for software developer Alex Carter." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example-portfolio.pages.dev" />
+  <meta property="og:image" content="images/og-placeholder.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">Alex Carter</a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <span class="sun">Light</span>
+          <span class="moon">Dark</span>
+        </button>
+        <a class="btn btn-sm" href="images/developer-resume.pdf" download>Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-layout reveal">
+        <div class="hero-content">
+          <p class="eyebrow">Software Developer</p>
+          <h1>Building Reliable Products With Clean, Scalable Code</h1>
+          <p class="lead">
+            I design and develop modern web experiences that balance performance, usability,
+            and maintainable architecture for growing teams.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Hire Me</a>
+          </div>
+          <div class="hero-stats" aria-label="Quick achievements">
+            <article>
+              <h2>4+ Years</h2>
+              <p>Experience</p>
+            </article>
+            <article>
+              <h2>25+</h2>
+              <p>Projects Delivered</p>
+            </article>
+            <article>
+              <h2>12</h2>
+              <p>Clients Served</p>
+            </article>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Developer profile highlight">
+          <h2>Currently Focused On</h2>
+          <ul>
+            <li>Frontend Engineering (HTML, CSS, JavaScript)</li>
+            <li>API Integration & Performance Optimization</li>
+            <li>Accessible UI and Product Quality</li>
+          </ul>
+          <a href="#contact" class="link-arrow">Let’s build something meaningful</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container reveal">
+        <p class="eyebrow">About Me</p>
+        <h2>Developer With Product Thinking</h2>
+        <div class="two-col">
+          <p>
+            I am a software developer passionate about building robust digital products that solve
+            real business problems. My approach combines clean engineering practices with practical
+            product decisions to ship features that users actually value.
+          </p>
+          <p>
+            I enjoy collaborating with cross-functional teams, improving code quality, and creating
+            smooth experiences across devices. I care deeply about readable code, accessibility,
+            and long-term maintainability.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>Technical Strengths</h2>
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <h3>Frontend</h3>
+            <p>HTML5, CSS3, JavaScript (ES6+), Responsive Design, Accessibility, Performance Tuning</p>
+          </article>
+          <article class="card skill-card">
+            <h3>Backend & APIs</h3>
+            <p>Node.js, Express, REST API Integration, Authentication Flows, Data Validation</p>
+          </article>
+          <article class="card skill-card">
+            <h3>Data & Tools</h3>
+            <p>MongoDB, PostgreSQL, Git, GitHub, CI/CD Basics, Cloudflare Pages Deployment</p>
+          </article>
+          <article class="card skill-card">
+            <h3>Collaboration</h3>
+            <p>Agile Workflows, Code Reviews, Documentation, Feature Planning, Stakeholder Communication</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected Work</h2>
+        <div class="cards-grid project-grid">
+          <article class="card project-card">
+            <h3>FinTrack Dashboard</h3>
+            <p>A finance analytics dashboard with interactive charts, role-based access, and optimized loading.</p>
+            <a href="#" aria-label="Read more about FinTrack Dashboard">View Case Study</a>
+          </article>
+          <article class="card project-card">
+            <h3>TaskFlow Pro</h3>
+            <p>A team productivity platform featuring drag-and-drop boards, notifications, and project insights.</p>
+            <a href="#" aria-label="Read more about TaskFlow Pro">View Case Study</a>
+          </article>
+          <article class="card project-card">
+            <h3>ShopGrid Commerce</h3>
+            <p>An e-commerce storefront with optimized product discovery, checkout flow, and mobile-first UX.</p>
+            <a href="#" aria-label="Read more about ShopGrid Commerce">View Case Study</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container reveal">
+        <p class="eyebrow">Services</p>
+        <h2>How I Can Help</h2>
+        <div class="cards-grid services-grid">
+          <article class="card service-card">
+            <h3>Website Development</h3>
+            <p>Responsive and high-performance websites built with clean architecture and scalable code.</p>
+          </article>
+          <article class="card service-card">
+            <h3>UI Implementation</h3>
+            <p>Pixel-accurate conversion from design to production-ready frontend with accessibility best practices.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Code Optimization</h3>
+            <p>Refactoring, performance audits, and quality improvements for maintainable and reliable applications.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2>What Clients Say</h2>
+        <div class="cards-grid testimonial-grid">
+          <article class="card testimonial-card">
+            <p>“Alex improved our product performance significantly and delivered features with exceptional quality.”</p>
+            <h3>Priya Nair</h3>
+            <span>Product Manager, NovaLabs</span>
+          </article>
+          <article class="card testimonial-card">
+            <p>“Strong engineering mindset and clear communication throughout the project lifecycle.”</p>
+            <h3>Daniel Brooks</h3>
+            <span>Founder, BridgeWorks</span>
+          </article>
+          <article class="card testimonial-card">
+            <p>“A dependable developer who ships clean code and thinks deeply about user experience.”</p>
+            <h3>Maya Chen</h3>
+            <span>Design Lead, PixelForge</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" id="cta">
+      <div class="container cta-box reveal">
+        <div>
+          <p class="eyebrow">Ready To Collaborate?</p>
+          <h2>Let’s Build Your Next Product</h2>
+          <p>I’m available for freelance projects, consulting, and long-term development partnerships.</p>
+        </div>
+        <a class="btn" href="#contact">Start a Conversation</a>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s Talk</h2>
+        <form class="contact-form" aria-label="Contact form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Project inquiry" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Alex Carter. All rights reserved.</p>
+      <ul class="social-links" aria-label="Social links">
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com" target="_blank" rel="noopener">X</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
